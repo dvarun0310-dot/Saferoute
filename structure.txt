@@ -1,0 +1,22 @@
+C:\Users\saisrikanth\Desktop\IOMP\saferoute-main\saferoute-main
+├── App.tsx
+├── backend
+├── components
+├── constants.ts
+├── index.css
+├── index.html
+├── index.tsx
+├── metadata.json
+├── node_modules
+├── package-lock.json
+├── package.json
+├── README.md
+├── screens
+├── services
+├── shared
+├── tsconfig.json
+├── types.js
+└── vite.config.ts
+
+directory: 6 file: 12
+

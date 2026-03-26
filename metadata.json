@@ -1,0 +1,7 @@
+{
+  "name": "SafeRoute",
+  "description": "A production-ready pedestrian-first navigation app focused on proactive safety guidance and pre-accident risk intelligence.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
